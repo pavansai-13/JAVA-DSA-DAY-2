@@ -1,0 +1,30 @@
+number programs
+automorphic number
+neon number
+duck number
+sunny number
+spy number
+happy number
+adam number
+evil number
+twin primes
+narcissistic/amstrong number
+circular number
+
+
+Array Data Structure 1-d
+
+1.read and write an array
+2.find the sum off array
+3.find the average
+4.find the largest/smallest element in an array
+5.count the even and odd number /prime
+6.count pos/neg
+7.reverse an array
+8.left rotate/right rotate an array
+9.array using string.
+
+
+
+
+
